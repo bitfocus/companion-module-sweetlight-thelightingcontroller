@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "sweetlight-thelightingcontroller",
+	"name": "SweetLight: The Lighting Controller",
+	"shortname": "TheLightingController",
+	"description": "The Lighting Controller (aka Showtec QuickDMX, Chauvet ShowXpress, Sweetlight Controller, Live Mobile)",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-sweetlight-thelightingcontroller.git",
+	"bugs": "https://github.com/bitfocus/companion-module-sweetlight-thelightingcontroller/issues",
+	"maintainers": [
+		{
+			"name": "Craig Dean",
+			"email": "thargy@yahoo.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["thelightingcontroller"],
+	"manufacturer": "SweetLight",
+	"products": ["The Lighting Controller"],
+	"keywords": ["Lighting", "DMX", "ShowXpress", "QuickDMX", "Chauvet", "Showtec", "Live Mobile"]
+}
